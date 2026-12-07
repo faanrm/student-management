@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Node / Backend
+backend/node_modules/
+backend/dist/
+
+# Node / Angular / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.angular/
+
+# Docker / DB
+postgres_data/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
