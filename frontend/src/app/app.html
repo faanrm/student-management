@@ -3,19 +3,14 @@
   [class]="isDark() ? 'bg-slate-900 text-slate-100' : 'bg-slate-50 text-slate-900'"
 >
   <div class="max-w-5xl mx-auto space-y-6">
-    <!-- En-tête -->
     <header
       class="flex flex-wrap items-center justify-between gap-4 p-4 rounded-xl shadow-sm border"
       [class]="isDark() ? 'bg-slate-800 border-slate-700' : 'bg-white border-slate-200'"
     >
       <div>
         <h1 class="text-xl font-bold">Gestion des Étudiants</h1>
-        <p class="text-sm" [class]="isDark() ? 'text-slate-400' : 'text-slate-500'">
-          PWA Offline-First
-        </p>
       </div>
 
-      <!-- Haut droite : Installer + Mode sombre + Non synchronisés + Online/Offline -->
       <div class="flex flex-wrap items-center gap-3">
         @if (canInstall()) {
           <button
@@ -61,8 +56,6 @@
         </span>
       </div>
     </header>
-
-    <!-- Formulaire simple -->
     <form
       (ngSubmit)="saveStudent()"
       class="p-4 rounded-xl shadow-sm border grid grid-cols-1 sm:grid-cols-5 gap-3 items-end"
@@ -133,8 +126,6 @@
         }
       </div>
     </form>
-
-    <!-- Barre de recherche -->
     <div>
       <input
         type="text"
@@ -145,8 +136,6 @@
         [class]="isDark() ? 'bg-slate-800 border-slate-700 text-white placeholder-slate-400' : 'bg-white border-slate-200'"
       />
     </div>
-
-    <!-- Tableau des étudiants -->
     <div
       class="rounded-xl shadow-sm border overflow-hidden"
       [class]="isDark() ? 'bg-slate-800 border-slate-700' : 'bg-white border-slate-200'"
